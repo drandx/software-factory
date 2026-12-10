@@ -1,0 +1,6 @@
+{
+  "name": "factory",
+  "version": "0.1.0",
+  "description": "A small agentic software factory: spec -> tests first -> build -> parallel review -> approver -> merge or human. Deterministic steps live in the `factory` CLI.",
+  "author": { "name": "Pablo Garcia" }
+}
